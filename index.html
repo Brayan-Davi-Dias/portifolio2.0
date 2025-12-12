@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Brayan Davi - Desenvolvedor Fullstack focado em soluções web performáticas.">
+    
+    <title>Brayan Davi | Desenvolvedor Fullstack</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo" aria-label="Voltar ao topo">Brayan<span>.dev</span></a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                    <li><a href="#skills" class="nav-link">Tecnologias</a></li>
+                    <li><a href="#projetos" class="nav-link">Projetos</a></li>
+                </ul>
+                <div class="nav-cta">
+                    <a href="#contato" class="btn-primary">Contato</a>
+                </div>
+            </nav>
+
+            <div class="hamburger" id="hamburger" aria-label="Abrir menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content fade-in">
+                <span class="badge"><i class="fa-solid fa-code"></i> Fullstack Developer</span>
+                <h1>Construindo experiências digitais <br> com <span class="highlight">foco e precisão</span>.</h1>
+                <p>Estudante de Análise e Desenvolvimento de Sistemas focado em criar soluções reais. Ajudo negócios a terem presença digital com código limpo e performance.</p>
+                
+                <div class="hero-btns">
+                    <a href="#projetos" class="btn-primary">Ver meu trabalho</a>
+                    <a href="https://github.com/Brayan-Davi-Dias" target="_blank" class="btn-secondary">
+                        <i class="fa-brands fa-github"></i> GitHub
+                    </a>
+                </div>
+                
+                <div class="scroll-indicator">
+                    <span>Role para explorar</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="section">
+            <div class="container about-wrapper">
+                <div class="about-text fade-in">
+                    <h2 class="section-title">Sobre mim</h2>
+                    <p class="lead">Unindo a lógica da programação com a mentalidade de crescimento contínuo.</p>
+                    <p>Meu nome é <strong>Brayan Davi</strong>. Atualmente, estou me especializando através do curso de <strong>Análise e Desenvolvimento de Sistemas</strong> e aplicando cada conceito na prática.</p>
+                    <p>Minha trajetória técnica inclui desenvolvimento de sites institucionais, automações em Python e estudo aprofundado de estruturas de dados. Não sou apenas alguém que escreve código, mas alguém que busca entender a regra de negócio do cliente para entregar a melhor solução.</p>
+                    <p>Fora da tela, sou <strong>Faixa roxa de Judô</strong>. A disciplina, o respeito e a resiliência do esporte são a base da minha ética profissional.</p>
+                    
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>HTML/CSS/JS</h3>
+                            <p>Front-End Sólido</p>
+                        </div>
+                        <div class="stat">
+                            <h3>Python</h3>
+                            <p>Lógica & Backend</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section bg-light">
+            <div class="container">
+                <h2 class="section-title center">Tech Stack</h2>
+                <div class="skills-wrapper fade-in">
+                    
+                    <div class="skill-category">
+                        <h3><i class="fa-solid fa-laptop-code"></i> Front-End</h3>
+                        <div class="skill-list">
+                            <span>HTML5 Semântico</span>
+                            <span>CSS3 / Flexbox / Grid</span>
+                            <span>JavaScript (ES6+)</span>
+                            <span>Design Responsivo</span>
+                            <span>Tailwind CSS</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3><i class="fa-solid fa-server"></i> Back-End & Ferramentas</h3>
+                        <div class="skill-list">
+                            <span>Python</span>
+                            <span>Lógica de Programação</span>
+                            <span>Git & GitHub</span>
+                            <span>VS Code</span>
+                            <span>SQL Básico</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="projetos" class="section">
+            <div class="container">
+                <h2 class="section-title">Projetos Selecionados</h2>
+                
+                <div class="projects-grid">
+                    <article class="project-card fade-in">
+                        <div class="card-header">
+                            <div class="folder-icon"><i class="fa-regular fa-folder-open"></i></div>
+                            <div class="links">
+                                <a href="https://github.com/Brayan-Davi-Dias" target="_blank" aria-label="Ver Código"><i class="fa-brands fa-github"></i></a>
+                                <a href="https://spinmec.com.br" target="_blank" aria-label="Ver Site Online"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <h3>SpinMec — Soluções Industriais</h3>
+                        <p class="project-desc">Website institucional desenvolvido para uma empresa de manutenção hidráulica e usinagem. O projeto focou em criar uma identidade visual sólida e melhorar a indexação da empresa no Google.</p>
+                        <div class="project-details">
+                            <p><strong>Desafio:</strong> Criar uma navegação intuitiva para clientes industriais.</p>
+                            <p><strong>Resultado:</strong> Site estático rápido, seguro e totalmente responsivo para mobile.</p>
+                        </div>
+                        <ul class="tech-list">
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                            <li>JavaScript</li>
+                        </ul>
+                    </article>
+
+                    <article class="project-card fade-in">
+                        <div class="card-header">
+                            <div class="folder-icon"><i class="fa-regular fa-folder-open"></i></div>
+                            <div class="links">
+                                <a href="https://github.com/Brayan-Davi-Dias" target="_blank"><i class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h3>Automações & Scripts Python</h3>
+                        <p class="project-desc">Coleção de scripts desenvolvidos para resolver problemas de lógica e automação de tarefas repetitivas. Demonstração de conhecimento em estruturas de controle e manipulação de dados.</p>
+                        <ul class="tech-list">
+                            <li>Python 3</li>
+                            <li>Lógica</li>
+                            <li>Algoritmos</li>
+                        </ul>
+                    </article>
+
+                    <article class="project-card coming-soon fade-in">
+                        <div class="card-header">
+                            <div class="folder-icon"><i class="fa-solid fa-hammer"></i></div>
+                        </div>
+                        <h3>Em Desenvolvimento...</h3>
+                        <p class="project-desc"> Novos projetos estão sendo desenvolvidos neste momento. Estou focado em aplicações Fullstack com React e integrações com banco de dados, buscando conectar e aplicar todos os meus conhecimentos.</p>
+
+                        <ul class="tech-list">
+                            <li>Next.js</li>
+                            <li>Node.js</li>
+                            <li>Loading...</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="section contact-section">
+            <div class="container center fade-in">
+                <p class="subtitle">Vamos conversar?</p>
+                <h2>Estou disponível para novas oportunidades.</h2>
+                <p class="contact-text">Se você busca um desenvolvedor dedicado, com sede de aprendizado e focado em resultados, entre em contato.</p>
+                <a href="mailto:brayan.davi2019@gmail.com" class="btn-primary btn-lg">Enviar E-mail</a>
+                
+                <div class="social-footer">
+                    <a href="https://www.linkedin.com/in/brayan-davi" target="_blank">LinkedIn</a>
+                    <a href="https://github.com/Brayan-Davi-Dias" target="_blank">GitHub</a>
+                    <a href="https://instagram.com/brayan.144_" target="_blank">Instagram</a>
+                    <a href="https://wa.me/5511983121427" target="_blank">WhatsApp</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-main">
+        <p>© 2025 Brayan Davi. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
