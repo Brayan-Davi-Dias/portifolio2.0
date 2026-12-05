@@ -426,10 +426,13 @@ img { max-width: 100%; display: block; }
         top: 0;
         right: -100%;
         width: 80%;
+        max-width: 320px;
         height: 100vh;
         background-color: #0a0a0a;
+        display: flex;
         flex-direction: column;
         justify-content: center;
+        align-items: center;
         transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
         box-shadow: -5px 0 15px rgba(0,0,0,0.8);
         border-left: 1px solid #222;
@@ -501,6 +504,18 @@ section[id] { scroll-margin-top: 90px; }
     border-color: rgba(245, 158, 11, 0.3);
 }
 
+/* Nota do app ao vivo (Render, plano gratuito) */
+.live-note {
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    background: rgba(37, 99, 235, 0.08);
+    border: 1px solid rgba(37, 99, 235, 0.2);
+    border-radius: 4px;
+    padding: 10px 12px;
+    margin-bottom: 20px;
+}
+.live-note i { color: var(--blue-tech); margin-right: 6px; }
+
 /* Listas de tecnologias quebram linha em vez de estourar */
 .tech-list { flex-wrap: wrap; row-gap: 6px; }
 
@@ -525,6 +540,19 @@ a:focus-visible, button:focus-visible {
     .section-subtitle { margin-top: -30px; }
     .contact-section h2 { font-size: 1.9rem; }
     .social-footer { flex-wrap: wrap; gap: 16px 30px; }
+}
+
+/* Telas bem pequenas (celular) */
+@media (max-width: 480px) {
+    .hero { min-height: 0; padding-top: calc(var(--header-height) + 40px); padding-bottom: 70px; }
+    .hero h1 { font-size: 2.1rem; }
+    .hero p { font-size: 1.1rem; }
+    .hero-meta { font-size: 0.9rem; }
+    .scroll-indicator { display: none; }
+    .project-card { padding: 22px; }
+    .section-title { font-size: 1.7rem; margin-bottom: 40px; }
+    .stat h3 { font-size: 1.8rem; }
+    .card-header .links a { padding: 6px; }
 }
 
 /* Animações */
