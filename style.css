@@ -186,6 +186,7 @@ img { max-width: 100%; display: block; }
     align-items: center;
     padding-top: var(--header-height);
     position: relative;
+    background: linear-gradient(rgba(5, 5, 5, 0.55), rgba(5, 5, 5, 0.75)), url('fundo-azul-preto.jpg') center/cover no-repeat;
 }
 
 .hero-content { max-width: 800px; }
