@@ -94,6 +94,34 @@ img { max-width: 100%; display: block; }
     background: rgba(220, 38, 38, 0.05);
 }
 
+/* Botão WhatsApp (Verde) */
+.btn-whatsapp {
+    background: #25D366;
+    color: #ffffff;
+    padding: 12px 30px;
+    border-radius: var(--border-radius);
+    font-weight: 600;
+    font-size: 1rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid transparent;
+}
+
+.btn-whatsapp:hover {
+    background: #1eb856;
+    box-shadow: 0 0 15px rgba(37, 211, 102, 0.4); /* Brilho Verde */
+    transform: translateY(-2px);
+}
+
+/* Botões da seção de contato */
+.contact-btns {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
 /* =========================================
    3. HEADER (VIDRO)
    ========================================= */
@@ -448,7 +476,7 @@ img { max-width: 100%; display: block; }
     
     .hero h1 { font-size: 2.5rem; }
     .hero-btns { flex-direction: column; width: 100%; }
-    .btn-primary, .btn-secondary { width: 100%; justify-content: center; text-align: center; }
+    .btn-primary, .btn-secondary, .btn-whatsapp { width: 100%; justify-content: center; text-align: center; }
     
     .about-container { grid-template-columns: 1fr; }
     .skills-wrapper { grid-template-columns: 1fr; }
